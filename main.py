@@ -170,7 +170,7 @@ async def create_output_table_async(issues: List[IssueInfo]) -> None:
 
 
     except Exception as e:
-        print(f"Error al procesar el issue {issue.key}: {e}")
+        print(f"Error al procesar el issue: {e}")
     
     output_manager.save_table_to_csv("output_table.csv")
 
